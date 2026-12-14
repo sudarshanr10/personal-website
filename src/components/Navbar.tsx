@@ -14,7 +14,10 @@ const ThemeToggle = () => {
 
   return (
     <motion.button
-      onClick={toggleTheme}
+      onClick={(e) => {
+        const r = e.currentTarget.getBoundingClientRect()
+        toggleTheme({ x: r.left + r.width / 2, y: r.top + r.height / 2 })
+      }}
       className="relative w-[42px] h-[42px] rounded-full flex items-center justify-center overflow-hidden"
       style={{ background: theme === 'light' ? '#111827' : '#f9fafb' }}
       whileHover={{ scale: 1.14, rotate: 20, boxShadow: glowColor }}

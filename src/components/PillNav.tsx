@@ -198,6 +198,7 @@ const PillNav = ({
                     <Link
                       role="menuitem"
                       to={item.href}
+                      aria-current={activeHref === item.href ? 'location' : undefined}
                       className={`pill${activeHref === item.href ? ' is-active' : ''}`}
                       aria-label={item.ariaLabel || item.label}
                       onMouseEnter={() => handleEnter(i)}
@@ -213,6 +214,7 @@ const PillNav = ({
                     <a
                       role="menuitem"
                       href={item.href}
+                      aria-current={activeHref === item.href ? 'location' : undefined}
                       className={`pill${activeHref === item.href ? ' is-active' : ''}`}
                       aria-label={item.ariaLabel || item.label}
                       onMouseEnter={() => handleEnter(i)}
@@ -253,6 +255,7 @@ const PillNav = ({
               {isRouterLink(item.href) ? (
                 <Link
                   to={item.href}
+                  aria-current={activeHref === item.href ? 'location' : undefined}
                   className={`mobile-menu-link${activeHref === item.href ? ' is-active' : ''}`}
                   onClick={() => setIsMobileMenuOpen(false)}
                 >
@@ -261,6 +264,7 @@ const PillNav = ({
               ) : (
                 <a
                   href={item.href}
+                  aria-current={activeHref === item.href ? 'location' : undefined}
                   className={`mobile-menu-link${activeHref === item.href ? ' is-active' : ''}`}
                   onClick={() => setIsMobileMenuOpen(false)}
                 >

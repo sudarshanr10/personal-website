@@ -1,10 +1,13 @@
-import { useRef, useState } from 'react'
+import { useRef } from 'react'
+import HeroDots from './HeroDots'
+import { Magnetic } from './ui'
 import { FaGithub, FaLinkedin, FaEnvelope } from 'react-icons/fa'
 import { motion, useMotionValue, useSpring, useTransform } from 'framer-motion'
 
+const NAME = 'Sudarshan'
+
 const Hero = () => {
   const heroRef = useRef<HTMLElement>(null)
-  const [mousePos, setMousePos] = useState({ x: 0, y: 0, active: false })
 
   // Spring-driven values for 3D photo tilt
   const rawX = useMotionValue(0)
@@ -17,13 +20,17 @@ const Hero = () => {
     if (!rect) return
     rawX.set(e.clientX - rect.left - rect.width / 2)
     rawY.set(e.clientY - rect.top - rect.height / 2)
-    setMousePos({ x: e.clientX - rect.left, y: e.clientY - rect.top, active: true })
+    // CSS variables instead of React state: no re-render on every mouse move
+    const el = heroRef.current!
+    el.style.setProperty('--mx', `${e.clientX - rect.left}px`)
+    el.style.setProperty('--my', `${e.clientY - rect.top}px`)
+    el.style.setProperty('--spot', '1')
   }
 
   const handleMouseLeave = () => {
     rawX.set(0)
     rawY.set(0)
-    setMousePos(m => ({ ...m, active: false }))
+    heroRef.current?.style.setProperty('--spot', '0')
   }
 
   return (
@@ -35,17 +42,13 @@ const Hero = () => {
       onMouseLeave={handleMouseLeave}
     >
       <style>{`
-        @keyframes name-gradient {
-          0%, 100% { background-position: 0% center; }
-          50%       { background-position: 100% center; }
-        }
         @keyframes ring-cw  { to { transform: rotate(360deg);  } }
         @keyframes ring-ccw { to { transform: rotate(-360deg); } }
         .ring-cw  { animation: ring-cw  22s linear infinite; }
         .ring-ccw { animation: ring-ccw 14s linear infinite; }
-        @media (prefers-reduced-motion: reduce) {
-          .ring-cw, .ring-ccw { animation-play-state: paused; }
-        }
+        .ring-glow { animation: ring-cw 8s linear infinite; }
+        @keyframes mouse-dot { 0% { transform: translateY(0); opacity: 1 } 70% { transform: translateY(10px); opacity: 0 } 100% { transform: translateY(0); opacity: 0 } }
+        .mouse-dot { animation: mouse-dot 1.8s ease-in-out infinite; }
       `}</style>
 
       {/* Centered aurora */}
@@ -53,23 +56,17 @@ const Hero = () => {
         <div style={{
           width: '110%', height: '80%',
           background: 'radial-gradient(ellipse at 50% 45%, rgba(99,102,241,0.13) 0%, rgba(139,92,246,0.07) 40%, transparent 68%)',
-          filter: 'blur(72px)',
         }} />
       </div>
 
-      {/* Dot grid */}
-      <div className="absolute inset-0 pointer-events-none" style={{
-        backgroundImage: 'radial-gradient(circle at 1px 1px, rgba(99,102,241,0.09) 1px, transparent 0)',
-        backgroundSize: '30px 30px',
-        maskImage: 'radial-gradient(ellipse 68% 68% at 50% 50%, black 20%, transparent 100%)',
-        WebkitMaskImage: 'radial-gradient(ellipse 68% 68% at 50% 50%, black 20%, transparent 100%)',
-      }} />
+      {/* Interactive dot field */}
+      <HeroDots />
 
-      {/* Cursor spotlight */}
+      {/* Cursor spotlight (driven by CSS variables) */}
       <div className="absolute inset-0 pointer-events-none" style={{
-        opacity: mousePos.active ? 1 : 0,
+        opacity: 'var(--spot, 0)',
         transition: 'opacity 0.55s ease',
-        background: `radial-gradient(420px circle at ${mousePos.x}px ${mousePos.y}px, rgba(99,102,241,0.08), transparent 55%)`,
+        background: 'radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%), rgba(99,102,241,0.08), transparent 55%)',
       }} />
 
       <div className="relative z-10 flex flex-col items-center text-center max-w-3xl mx-auto w-full">
@@ -86,6 +83,17 @@ const Hero = () => {
             className="relative"
             style={{ rotateX, rotateY }}
           >
+            {/* Rotating conic glow */}
+            <div
+              className="ring-glow absolute rounded-full pointer-events-none"
+              style={{
+                inset: -10,
+                background: 'conic-gradient(from 0deg, #60a5fa, #a78bfa, #f472b6, #fbbf24, #60a5fa)',
+                filter: 'blur(18px)',
+                opacity: 0.55,
+              }}
+            />
+
             {/* Outer CW dashed ring */}
             <div
               className="ring-cw absolute rounded-full pointer-events-none"
@@ -118,7 +126,7 @@ const Hero = () => {
               <img
                 src="/profpic.JPEG"
                 alt="Sudarshan"
-                className="w-28 h-28 rounded-full object-cover object-top block"
+                className="w-32 h-32 rounded-full object-cover object-top block"
               />
             </div>
           </motion.div>
@@ -134,25 +142,33 @@ const Hero = () => {
           software engineer
         </motion.p>
 
-        {/* Name — slide-up reveal + flowing gradient */}
-        <div style={{ overflow: 'hidden' }} className="mb-5">
-          <motion.h1
-            initial={{ y: '105%' }}
-            animate={{ y: 0 }}
-            transition={{ duration: 0.75, ease: [0.16, 1, 0.3, 1], delay: 0.14 }}
-            className="text-[2.8rem] sm:text-[4.2rem] md:text-[5.8rem] lg:text-[7rem] font-black tracking-tighter leading-[0.88] select-none"
-            style={{
-              background: 'linear-gradient(90deg, #3b82f6, #8b5cf6, #ec4899, #8b5cf6, #3b82f6)',
-              backgroundSize: '300% auto',
-              WebkitBackgroundClip: 'text',
-              WebkitTextFillColor: 'transparent',
-              backgroundClip: 'text',
-              animation: 'name-gradient 7s ease infinite',
-            }}
-          >
-            Sudarshan
-          </motion.h1>
-        </div>
+        {/* Name: letter-by-letter reveal, continuous gradient, hover bounce */}
+        <h1
+          aria-label="Sudarshan"
+          className="mb-5 text-[2.8rem] sm:text-[4.2rem] md:text-[5.8rem] lg:text-[7rem] font-black tracking-tighter leading-[0.95] select-none flex"
+        >
+          {NAME.split('').map((ch, i) => (
+            <span key={i} className="inline-block overflow-hidden pb-[0.08em]" aria-hidden>
+              <motion.span
+                className="inline-block cursor-default"
+                initial={{ y: '110%', rotate: 8 }}
+                animate={{ y: 0, rotate: 0 }}
+                transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1], delay: 0.15 + i * 0.05 }}
+                whileHover={{ y: -10, transition: { type: 'spring', stiffness: 500, damping: 12 } }}
+                style={{
+                  background: 'linear-gradient(90deg, #3b82f6, #8b5cf6, #ec4899, #8b5cf6, #3b82f6)',
+                  backgroundSize: `${NAME.length * 100}% 100%`,
+                  backgroundPosition: `${(i / (NAME.length - 1)) * 100}% 0`,
+                  WebkitBackgroundClip: 'text',
+                  WebkitTextFillColor: 'transparent',
+                  backgroundClip: 'text',
+                }}
+              >
+                {ch}
+              </motion.span>
+            </span>
+          ))}
+        </h1>
 
         {/* Gradient rule */}
         <motion.div
@@ -174,26 +190,30 @@ const Hero = () => {
           transition={{ duration: 0.4, delay: 0.42 }}
           className="flex flex-wrap justify-center gap-3"
         >
+          <Magnetic>
           <motion.a
             href="mailto:sudarshan86.ramesh@gmail.com"
-            whileHover={{ scale: 1.04 }}
+            whileHover={{ scale: 1.05, boxShadow: '0 10px 30px -8px rgba(139,92,246,0.6)' }}
             whileTap={{ scale: 0.96 }}
-            className="group relative inline-flex items-center gap-2 px-7 py-3 border border-gray-200 dark:border-gray-700 text-gray-700 dark:text-gray-300 text-sm font-semibold rounded-xl overflow-hidden transition-colors duration-200 hover:border-transparent hover:text-white"
+            className="group relative inline-flex items-center gap-2 px-7 py-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2 focus-visible:ring-offset-white dark:focus-visible:ring-offset-gray-950 text-white text-sm font-semibold rounded-xl overflow-hidden shadow-lg shadow-violet-500/25"
           >
-            <span className="absolute inset-0 bg-gradient-to-r from-blue-600 to-violet-600 opacity-0 group-hover:opacity-100 transition-opacity duration-200" />
+            <span className="absolute inset-0 bg-gradient-to-r from-blue-600 via-violet-600 to-pink-500" />
+            <span className="absolute inset-0 bg-gradient-to-r from-pink-500 via-violet-600 to-blue-600 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
             <span className="relative flex items-center gap-2">
               <FaEnvelope size={13} />
               Email Me
             </span>
           </motion.a>
+          </Magnetic>
 
+          <Magnetic>
           <motion.a
             href="https://github.com/sudarshanr10"
             target="_blank"
             rel="noopener noreferrer"
             whileHover={{ scale: 1.04 }}
             whileTap={{ scale: 0.96 }}
-            className="group relative inline-flex items-center gap-2 px-7 py-3 border border-gray-200 dark:border-gray-700 text-gray-700 dark:text-gray-300 text-sm font-semibold rounded-xl overflow-hidden transition-colors duration-200 hover:border-transparent"
+            className="group relative inline-flex items-center gap-2 px-7 py-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2 focus-visible:ring-offset-white dark:focus-visible:ring-offset-gray-950 border border-gray-200 dark:border-gray-700 text-gray-700 dark:text-gray-300 text-sm font-semibold rounded-xl overflow-hidden transition-colors duration-200 hover:border-transparent"
           >
             <span className="absolute inset-0 bg-gray-900 dark:bg-white opacity-0 group-hover:opacity-100 transition-opacity duration-200" />
             <span className="relative flex items-center gap-2 group-hover:text-white dark:group-hover:text-gray-900 transition-colors duration-200">
@@ -201,14 +221,16 @@ const Hero = () => {
               GitHub
             </span>
           </motion.a>
+          </Magnetic>
 
+          <Magnetic>
           <motion.a
             href="https://www.linkedin.com/in/sudarshan-ramesh-424386204/"
             target="_blank"
             rel="noopener noreferrer"
             whileHover={{ scale: 1.04 }}
             whileTap={{ scale: 0.96 }}
-            className="group relative inline-flex items-center gap-2 px-7 py-3 border border-gray-200 dark:border-gray-700 text-gray-700 dark:text-gray-300 text-sm font-semibold rounded-xl overflow-hidden transition-colors duration-200 hover:border-transparent hover:text-white"
+            className="group relative inline-flex items-center gap-2 px-7 py-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2 focus-visible:ring-offset-white dark:focus-visible:ring-offset-gray-950 border border-gray-200 dark:border-gray-700 text-gray-700 dark:text-gray-300 text-sm font-semibold rounded-xl overflow-hidden transition-colors duration-200 hover:border-transparent hover:text-white"
           >
             <span className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-200" style={{ background: '#0077b5' }} />
             <span className="relative flex items-center gap-2">
@@ -216,6 +238,7 @@ const Hero = () => {
               LinkedIn
             </span>
           </motion.a>
+          </Magnetic>
         </motion.div>
 
         {/* Scroll hint */}
@@ -225,15 +248,12 @@ const Hero = () => {
           transition={{ duration: 0.5, delay: 0.62 }}
           className="mt-16 flex flex-col items-center gap-2"
         >
-          <span className="text-[9px] font-mono tracking-[0.35em] uppercase text-gray-300 dark:text-gray-700">
+          <span className="w-6 h-10 rounded-full border-2 border-gray-300 dark:border-gray-600 flex justify-center pt-2" aria-hidden>
+            <span className="mouse-dot w-1 h-2 rounded-full bg-gradient-to-b from-blue-500 to-violet-500" />
+          </span>
+          <span className="text-[10px] font-mono tracking-[0.35em] uppercase text-gray-500 dark:text-gray-400">
             scroll
           </span>
-          <motion.div
-            animate={{ y: [0, 6, 0] }}
-            transition={{ repeat: Infinity, duration: 2.2, ease: 'easeInOut' }}
-            className="w-px h-8 rounded-full"
-            style={{ background: 'linear-gradient(to bottom, rgba(99,102,241,0.5), transparent)' }}
-          />
         </motion.div>
 
       </div>

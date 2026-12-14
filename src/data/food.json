@@ -1,0 +1,1623 @@
+{
+  "beliUrl": "https://beliapp.co/app/sudarshanr10",
+  "updated": "2026-12-14",
+  "categories": {
+    "Desserts": [
+      {
+        "name": "Denville Dairy",
+        "location": "Denville, NJ",
+        "score": 10.0,
+        "cuisines": [
+          "Ice Cream"
+        ],
+        "price": "$",
+        "note": ""
+      },
+      {
+        "name": "BJ's Restaurant & Brewhouse",
+        "location": "Brentwood, CA",
+        "score": 9.9,
+        "cuisines": [
+          "American"
+        ],
+        "price": "$$",
+        "note": ""
+      },
+      {
+        "name": "The Baked Bear",
+        "location": "New Brunswick, NJ",
+        "score": 9.7,
+        "cuisines": [
+          "Dessert",
+          "Ice Cream",
+          "Cookies"
+        ],
+        "price": "$",
+        "note": ""
+      },
+      {
+        "name": "The Scoop N Scootery",
+        "location": "Arlington, VA",
+        "score": 9.6,
+        "cuisines": [
+          "Ice Cream"
+        ],
+        "price": "$$",
+        "note": "Cannolis N’ Cream is actually so tuff, the flavor profile was great from the mixture of the cannoli cream and the oregon cream. The initial texture was great from the crushed cannoli and the chocolate chips. One downside though was that you need to eat it quickly for it to remain in tact as it became liquidy towards the end."
+      },
+      {
+        "name": "Gil & Bert's Ice Cream",
+        "location": "Cranbury, NJ",
+        "score": 9.5,
+        "cuisines": [
+          "Ice Cream"
+        ],
+        "price": "$",
+        "note": ""
+      },
+      {
+        "name": "Mimi's Handmade Ice Cream",
+        "location": "Arlington, VA",
+        "score": 9.3,
+        "cuisines": [
+          "Ice Cream"
+        ],
+        "price": "$$",
+        "note": "For the Cinnamon Toast Crunch, the flavor profile and richness was insane. The flavor profile was genuinely 1:1 with actual cinnamon toast cereal, which I absolutely loved. As for the Super Oreo, the flavor profile was good too, but I wouldn’t say it was anything extraordinary. I think texturally both of these scoops were fantastic, as both were very velvety and creamy and wasn’t too dense at all. Only improvement I think I could make was I wish the mix-ins of the Oreo scoop were more apparent and obvious and the Oreo pieces itself were a little soggy. Other than that, the texture was great for both scoops. Overall, an amazing experience."
+      },
+      {
+        "name": "Caffè Panna",
+        "location": "New York, NY",
+        "score": 9.2,
+        "cuisines": [
+          "Ice Cream",
+          "Dessert"
+        ],
+        "price": "$$$",
+        "note": "Hands down the best soft serve ice cream I’ve ever had! The ice cream had this rich, decadent chocolate flavor that was perfectly complemented by the soft, fudgy brownie pieces mixed throughout. The balance between the creamy soft serve and dense, fudgy brownies made every bite genuinely incredible!"
+      },
+      {
+        "name": "Melba Ice Creamery",
+        "location": "Lawrence Township, NJ",
+        "score": 9.1,
+        "cuisines": [
+          "Ice Cream"
+        ],
+        "price": "$",
+        "note": "Texturally, this ice cream was fantastic as it was pretty dense but very smooth. I truly believe these were the best mix-ins I’ve had alongside Denville Dairy. For the Graham Canyon, the flavor profile was amazing and it wasn’t too sweet at all, which you usually get with Smore based flavors. As for the Doughboy, it was really good as well but I beleive the mix-in carries the flavor despite it still being pretty solid. Arguably top 3 ice cream in NJ."
+      },
+      {
+        "name": "Anita La Mamma del Gelato",
+        "location": "New York, NY",
+        "score": 8.9,
+        "cuisines": [
+          "Gelato",
+          "Cafe",
+          "Italian"
+        ],
+        "price": "$$$",
+        "note": ""
+      },
+      {
+        "name": "The Bent Spoon",
+        "location": "Princeton, NJ",
+        "score": 8.8,
+        "cuisines": [
+          "Dessert",
+          "Ice Cream"
+        ],
+        "price": "$$",
+        "note": "For both scoops, the texture of the ice cream was great and felt high quality. For the vanilla flavor, the flavor profile was not my favorite, but it was still pretty good. However, the lavender was great! I thoroughly enjoyed it as it was super unique and rich."
+      },
+      {
+        "name": "Ice Moon",
+        "location": "Elizabeth, NJ",
+        "score": 8.7,
+        "cuisines": [
+          "Ice Cream",
+          "Bubble Tea"
+        ],
+        "price": "",
+        "note": ""
+      },
+      {
+        "name": "GERMANO'S Premium Gelato & Coffee",
+        "location": "Pequannock Township, NJ",
+        "score": 8.5,
+        "cuisines": [
+          "Gelato"
+        ],
+        "price": "$$",
+        "note": ""
+      },
+      {
+        "name": "Meadowlark Dairy",
+        "location": "Pleasanton, CA",
+        "score": 8.4,
+        "cuisines": [
+          "Ice Cream",
+          "Dessert"
+        ],
+        "price": "$",
+        "note": ""
+      },
+      {
+        "name": "Nicholas Creamery North Brunswick",
+        "location": "North Brunswick Township, NJ",
+        "score": 8.3,
+        "cuisines": [
+          "Ice Cream"
+        ],
+        "price": "$$",
+        "note": ""
+      },
+      {
+        "name": "Halo Pub",
+        "location": "Princeton, NJ",
+        "score": 8.2,
+        "cuisines": [
+          "Dessert",
+          "Ice Cream"
+        ],
+        "price": "$",
+        "note": ""
+      },
+      {
+        "name": "Handel's Homemade Ice Cream",
+        "location": "Brentwood, CA",
+        "score": 8.0,
+        "cuisines": [
+          "Ice Cream",
+          "Dessert"
+        ],
+        "price": "$",
+        "note": ""
+      },
+      {
+        "name": "Ben & Jerry’s",
+        "location": "Silver Spring, MD",
+        "score": 7.9,
+        "cuisines": [
+          "Ice Cream"
+        ],
+        "price": "$$",
+        "note": ""
+      },
+      {
+        "name": "Cinnabon",
+        "location": "McLean, VA",
+        "score": 7.8,
+        "cuisines": [
+          "Dessert",
+          "Bakery"
+        ],
+        "price": "$",
+        "note": "I love cinnamon rolls"
+      },
+      {
+        "name": "Van Leeuwen Ice Cream",
+        "location": "New York, NY",
+        "score": 7.6,
+        "cuisines": [
+          "Ice Cream",
+          "Dessert"
+        ],
+        "price": "$$",
+        "note": ""
+      },
+      {
+        "name": "Venchi",
+        "location": "New York, NY",
+        "score": 7.5,
+        "cuisines": [
+          "Dessert",
+          "Gelato",
+          "Italian"
+        ],
+        "price": "$$",
+        "note": "The inside of the cup was coated with a rich hazelnut chocolate spread studded with crunchy hazelnut bits, adding incredible texture to every bite. The richness of the spread contrasted beautifully with the light, refreshing qualities of both gelato flavors. While the spread was a standout, I felt the gelato itself could’ve been more flavorful."
+      },
+      {
+        "name": "Insomnia Cookies",
+        "location": "New Brunswick, NJ",
+        "score": 7.4,
+        "cuisines": [
+          "Cookies",
+          "Ice Cream"
+        ],
+        "price": "$$",
+        "note": "Not my typical order, so ranking going to be a little lower this time around. Ice cream was good, pretty standard as it was nothing extraordinary. Cookie was also pretty standard."
+      },
+      {
+        "name": "Meet Fresh",
+        "location": "Edison, NJ",
+        "score": 7.2,
+        "cuisines": [
+          "Taiwanese",
+          "Dessert",
+          "Bubble Tea"
+        ],
+        "price": "$",
+        "note": ""
+      },
+      {
+        "name": "La Bella Ferrara",
+        "location": "New York, NY",
+        "score": 7.1,
+        "cuisines": [
+          "Bakery"
+        ],
+        "price": "$",
+        "note": "Texture was pretty standard for gelato, flavor wasn’t as rich as the gelato i’ve gotten from other places. Definitely have had better gelato."
+      },
+      {
+        "name": "Cuppa Yo Dublin CA",
+        "location": "Dublin, CA",
+        "score": 7.0,
+        "cuisines": [
+          "Frozen Yogurt"
+        ],
+        "price": "$$",
+        "note": ""
+      },
+      {
+        "name": "Redberry: Frozen Yogurt, Smoothies & Bowls",
+        "location": "Plainsboro Township, NJ",
+        "score": 6.8,
+        "cuisines": [
+          "Dessert",
+          "Ice Cream"
+        ],
+        "price": "$",
+        "note": ""
+      },
+      {
+        "name": "Carlo's Bakery",
+        "location": "New York, NY",
+        "score": 6.7,
+        "cuisines": [
+          "Bakery",
+          "Sicilian"
+        ],
+        "price": "$$",
+        "note": "probably not the best item I could’ve gotten, will go here again and try out the more popular items"
+      }
+    ],
+    "Bakeries": [
+      {
+        "name": "Levain Bakery – Flatiron",
+        "location": "New York, NY",
+        "score": 10.0,
+        "cuisines": [
+          "Cookies"
+        ],
+        "price": "$$",
+        "note": ""
+      },
+      {
+        "name": "Broad Nosh Bagels 42nd Street",
+        "location": "New York, NY",
+        "score": 9.8,
+        "cuisines": [
+          "Bagels"
+        ],
+        "price": "$$",
+        "note": ""
+      },
+      {
+        "name": "Utopia Bagels",
+        "location": "New York, NY",
+        "score": 9.7,
+        "cuisines": [
+          "Bagels",
+          "Sandwiches",
+          "Breakfast"
+        ],
+        "price": "$",
+        "note": "From a textural standpoint, this was probably the best bagel I’ve ever had. It was incredibly soft while still having just enough density to maintain great structural integrity. The flavor of the bagel itself was amazing, which is especially impressive considering how many bagel shops struggle to get egg bagels right. The smoked salmon was incredibly rich and flavorful, complementing the cream cheese perfectly, which added a refreshing balance to the overall richness. It was definitely a heavy bagel, to say the least, but absolutely worth it. Easily one of the best bagels in the city, if not the best!"
+      },
+      {
+        "name": "BagelFresh Deli and Grill",
+        "location": "North Brunswick Township, NJ",
+        "score": 9.6,
+        "cuisines": [
+          "American",
+          "Delicatessen",
+          "Breakfast"
+        ],
+        "price": "$",
+        "note": ""
+      },
+      {
+        "name": "Funny Face Bakery",
+        "location": "New York, NY",
+        "score": 9.4,
+        "cuisines": [
+          "Bakery",
+          "Dessert",
+          "Cookies"
+        ],
+        "price": "$$",
+        "note": ""
+      },
+      {
+        "name": "MidnighTreats",
+        "location": "College Park, MD",
+        "score": 9.2,
+        "cuisines": [
+          "Cookies"
+        ],
+        "price": "$$",
+        "note": "These cookies came cold by the time they got to us. However, when we heated the cookies up for a bit, these cookies were great! I believe these cookies were well balanced in flavor. Specifically, for the brownie, cinna-roll, and birthday cake, the flavors of the mixins combined really nicely."
+      },
+      {
+        "name": "Apollo Bagels",
+        "location": "New York, NY",
+        "score": 9.1,
+        "cuisines": [
+          "Bagels"
+        ],
+        "price": "$$",
+        "note": "The bagel itself had great flavor and a crispy exterior. The smoked salmon was rich and perfectly complemented the light cream cheese, salty capers, red onions, and fresh dill. Everything tasted really well-balanced and refreshing. My only complaint was that the bagel was a little tough to chew, and it’s definitely on the pricier side. Otherwise, a very solid bagel!"
+      },
+      {
+        "name": "Call Your Mother Deli - Ballston",
+        "location": "Arlington, VA",
+        "score": 8.9,
+        "cuisines": [
+          "Bagels",
+          "Breakfast",
+          "Brunch"
+        ],
+        "price": "$$",
+        "note": "The flavor profile of this bagel was insane! Za’atar is a pretty unique flavor and complemented really well with the Garlic Herb Cream Cheese used. My only issue with this is that the bagel itself was a little chewy and tough. Otherwise, a really great bagel."
+      },
+      {
+        "name": "Bethesda Bagels",
+        "location": "Arlington, VA",
+        "score": 8.8,
+        "cuisines": [
+          "Bagels"
+        ],
+        "price": "$",
+        "note": ""
+      },
+      {
+        "name": "Scala Pastry Shop",
+        "location": "North Brunswick Township, NJ",
+        "score": 8.7,
+        "cuisines": [
+          "Bakery"
+        ],
+        "price": "$$",
+        "note": "The cannoli was fire holy"
+      },
+      {
+        "name": "Belle Journée - Princeton",
+        "location": "Princeton, NJ",
+        "score": 8.5,
+        "cuisines": [
+          "Bakery"
+        ],
+        "price": "$$",
+        "note": ""
+      },
+      {
+        "name": "Chip City",
+        "location": "Arlington, VA",
+        "score": 8.3,
+        "cuisines": [
+          "Dessert",
+          "Cookies"
+        ],
+        "price": "$$",
+        "note": "The presentation was pretty mid but this cookie’s flavor profile was great as the biscoff spread was so rich. However, the structural integrity sucked though when it was warmed up and ended up being really messy. The texture wasn’t great either as I found the cookie a little tough on the outside. I still enjoyed it, but definitely things to improve on here."
+      },
+      {
+        "name": "Tommy's Bagels & Deli",
+        "location": "Manalapan Township, NJ",
+        "score": 8.2,
+        "cuisines": [
+          "Bagels"
+        ],
+        "price": "$",
+        "note": "The bagel itself was flavorful, with a dense yet pillowy-soft texture and bits of jalapeño that added a subtle kick and depth of flavor. However, the lox spread was somewhat underwhelming and lacked the richness I was hoping for. Overall, a great and refreshing bagel."
+      },
+      {
+        "name": "Tompkins Square Bagels | East Village Bagels",
+        "location": "New York, NY",
+        "score": 8.1,
+        "cuisines": [
+          "Bagels",
+          "Sandwiches"
+        ],
+        "price": "$$",
+        "note": "Texture-wise, this bagel was incredibly soft, which I honestly think was its saving grace. However, I wasn’t really getting that subtle kick I was expecting, and the jalapeño flavor felt a little lackluster, lacking the richness and depth I had hoped for. As for the cream cheese, it was super refreshing, but again, it didn’t quite deliver the level of flavor I personally would’ve liked."
+      },
+      {
+        "name": "Bagel Hole",
+        "location": "West Windsor Township, NJ",
+        "score": 7.9,
+        "cuisines": [
+          "Delicatessen",
+          "Coffee",
+          "Bagels"
+        ],
+        "price": "$",
+        "note": "The bagel was fairly flavorful with a soft interior, though I would’ve preferred a slightly less crispy exterior. The scallion cream cheese was light and refreshing, exactly what I was looking for, and generously spread without spilling out with each bite. Overall, a solid bagel spot, though I’m interested in exploring other options when I get the chance."
+      },
+      {
+        "name": "Bagel Street Grill",
+        "location": "Plainsboro Township, NJ",
+        "score": 7.8,
+        "cuisines": [
+          "Bagels"
+        ],
+        "price": "$",
+        "note": "The texture of the bagel was really nice as it was soft and easy to eat. However, I do think the overall flavor of the bagel was lacking as I wasn’t really getting the Jalapeno flavor and the Lox spread itself wasn’t that rich. Texture definitely carried here."
+      },
+      {
+        "name": "The Bagel Nook",
+        "location": "Princeton, NJ",
+        "score": 7.6,
+        "cuisines": [
+          "Bagels",
+          "Breakfast"
+        ],
+        "price": "$",
+        "note": "My cinnamon bagel was great! The cinnamon flavor was amazing, but the bagel itself was a little tough. The french toast bagel was decently good, but experienced the same problem with the bagel itself. In addition, the chocolate fudge cream cheese had an overpowering cream cheese taste that wasn’t great."
+      },
+      {
+        "name": "maman",
+        "location": "Princeton, NJ",
+        "score": 7.5,
+        "cuisines": [
+          "Cafe",
+          "Bakery",
+          "French"
+        ],
+        "price": "$$",
+        "note": "For the maman, I found the exterior was too toasted and crispy. However, the center was rlly fluffy and soft, and the flavors were nice. Only some of the center was like this, as a lot of the texture of the center wasn’t a little tough to chew and wasn’t as flavorful. \n\nFor the cookie, I found the cookie’s exterior was great, but a little too crispy. It was so weird, good amount of the cookie was lacking that rich nutty flavor and just felt like an average cookie. However, the rest of it felt like the opposite. \n\nI feel like the oven they used contributed to the unevenness of the texture between both."
+      },
+      {
+        "name": "Brooklyn Bagel Bakery",
+        "location": "Arlington, VA",
+        "score": 7.3,
+        "cuisines": [
+          "Bagels"
+        ],
+        "price": "$",
+        "note": "Flavor-wise, this bagel was pretty good. The garlic & herb cream cheese was rich and very garlicky, which is just how I like it. The bagel itself had a subtle jalapeño flavor with a slight kick, though I would’ve preferred it to be more pronounced. The cheddar, however, was barely noticeable. Texturally, this is where the bagel lost points. It was excessively chewy and tough to bite through, making the overall eating experience less satisfying. Had the texture been better, this could’ve been a great bagel."
+      },
+      {
+        "name": "The Bagelry",
+        "location": "Silver Spring, MD",
+        "score": 7.2,
+        "cuisines": [
+          "Bagels",
+          "Delicatessen"
+        ],
+        "price": "$",
+        "note": "In terms of portion size, the bagel was pretty small. Texture-wise, it had a nice, crispy exterior, but the inside wasn’t as soft as I would’ve liked. Flavor-wise, the lox spread was decently rich, but I’ve definitely had better. Overall, it was refreshing, but not something I’d particularly crave or go out of my way to get again. Not much else to say about this one."
+      },
+      {
+        "name": "Monroe Bagel and Pastry Cafe",
+        "location": "Monroe Township, NJ",
+        "score": 7.0,
+        "cuisines": [
+          "Bagels"
+        ],
+        "price": "",
+        "note": "At first look, this bagel is huge: the quantity was insane, but I suppose it makes sense for the price. Texturally, it was amazing as it was super airy, soft, and structurally in tact as I was biting into it as cream cheese wasn’t spilling over. However, I found the flavors to be lacking a little as I wasn’t getting the egg in the bagel and the dill & garlic cream cheese wasn’t as garlicky as I would’ve liked. Refreshing bagel though."
+      },
+      {
+        "name": "O'Bagel & Deli",
+        "location": "New Brunswick, NJ",
+        "score": 6.8,
+        "cuisines": [
+          "Delicatessen",
+          "Coffee",
+          "Bagels"
+        ],
+        "price": "$",
+        "note": ""
+      },
+      {
+        "name": "Heaven's Hot Bagels",
+        "location": "New York, NY",
+        "score": 6.7,
+        "cuisines": [
+          "Bagels",
+          "Sandwiches"
+        ],
+        "price": "$",
+        "note": ""
+      },
+      {
+        "name": "Bagel Boys & Deli",
+        "location": "North Brunswick Township, NJ",
+        "score": 5.9,
+        "cuisines": [
+          "Delicatessen"
+        ],
+        "price": "$",
+        "note": "Texturally, the bagel was nice and soft and had a nice crispy exterior. However, I do think the bagel itself wasn’t that flavorful. I wasn’t really getting the jalapeno flavor and it just didn’t go that well with the cream cheese I got."
+      },
+      {
+        "name": "Voodoo Doughnut",
+        "location": "Denver, CO",
+        "score": 5.1,
+        "cuisines": [
+          "Donuts"
+        ],
+        "price": "$",
+        "note": ""
+      },
+      {
+        "name": "Auntie Anne's",
+        "location": "Livermore, CA",
+        "score": 4.2,
+        "cuisines": [
+          "Pretzels"
+        ],
+        "price": "$",
+        "note": ""
+      }
+    ],
+    "Restaurants": [
+      {
+        "name": "Mangia Toscano",
+        "location": "Metuchen, NJ",
+        "score": 10.0,
+        "cuisines": [
+          "Italian"
+        ],
+        "price": "$$$",
+        "note": "Took my family friends out for dinner and wanted to treat them to a more upscale restaurant.\n\nUsually, restaurants like these can be disappointing because of the price, but this restaurant was fantastic.\n\nTo start off, the ambiance was great. The low lighting paired with the interior design really topped it all off and gave the restaurant an intimate, upscale feel.\n\nIn terms of the food, the entrees, specifically the Cacio e Pepe & the Gnocchi, were incredibly rich in flavor, as they both had a rather deep, aged béchamel-like flavor. The pasta itself was cooked perfectly, and the sauces on all of the pastas really clung to the noodles, making every bite flavorful."
+      },
+      {
+        "name": "Adel's Famous Halal Food",
+        "location": "New York, NY",
+        "score": 10.0,
+        "cuisines": [
+          "Middle Eastern",
+          "Halal",
+          "Food Truck"
+        ],
+        "price": "$",
+        "note": ""
+      },
+      {
+        "name": "Chaska restaurant",
+        "location": "South Brunswick Township, NJ",
+        "score": 9.9,
+        "cuisines": [
+          "Halal",
+          "Burgers"
+        ],
+        "price": "$$",
+        "note": ""
+      },
+      {
+        "name": "OBAO",
+        "location": "New York, NY",
+        "score": 9.9,
+        "cuisines": [
+          "Thai",
+          "Vietnamese"
+        ],
+        "price": "$$$",
+        "note": ""
+      },
+      {
+        "name": "F St. Social",
+        "location": "Belmar, NJ",
+        "score": 9.8,
+        "cuisines": [
+          "Pizza",
+          "American"
+        ],
+        "price": "",
+        "note": ""
+      },
+      {
+        "name": "Ayat",
+        "location": "Princeton, NJ",
+        "score": 9.8,
+        "cuisines": [
+          "Palestinian",
+          "Mediterranean",
+          "Middle Eastern"
+        ],
+        "price": "$$$",
+        "note": "The Pizzawarma had some of the best beef I’ve ever tasted, seasoned to perfection with Middle Eastern spices and an incredible chew. The pomegranate molasses added a slightly tart sweetness that contrasted beautifully with the savory meat. The pickles and sumac onions brought a sharp, tangy punch that cut through the creamy, nutty richness of the tahini. The salty, milky, and chewy halloumi was the cherry on top, while the wood-fired crust added an amazing char and smoky depth. Easily some of the best authentic Middle Eastern food I’ve ever had.\n\nThe mixed shawarma platter was also excellent, though the rice could’ve used more seasoning and the shawarma was a bit too charred, making the meat slightly tougher than I’d prefer. Still, an incredible meal, but the Pizzawarma was on another level."
+      },
+      {
+        "name": "Bronzes Taqueria",
+        "location": "Pleasanton, CA",
+        "score": 9.8,
+        "cuisines": [
+          "Mexican",
+          "Taqueria"
+        ],
+        "price": "",
+        "note": ""
+      },
+      {
+        "name": "Taco Empreso",
+        "location": "Edison, NJ",
+        "score": 9.7,
+        "cuisines": [
+          "Mexican",
+          "Halal"
+        ],
+        "price": "$$",
+        "note": ""
+      },
+      {
+        "name": "Tejas Birria- San Antonio",
+        "location": "San Antonio, TX",
+        "score": 9.7,
+        "cuisines": [
+          "Mexican"
+        ],
+        "price": "$",
+        "note": ""
+      },
+      {
+        "name": "Halal Tasty Treat",
+        "location": "Arlington, VA",
+        "score": 9.6,
+        "cuisines": [
+          "Halal",
+          "Mediterranean",
+          "Falafel"
+        ],
+        "price": "$",
+        "note": "This platter was actually immaculate. The rice was deadass like biryani as it was seasoned to perfection. The lamb and chicken in combination were super tender, juicy, and flavorful. The chipotle, hot and white sauces worked incredibly well together. To top it off, the salad was immensely refreshing and contrasted nicely with the rest of the platter.  I genuinely am unsure of how to make this platter better. Best platter in the DMV by a mile."
+      },
+      {
+        "name": "Blazin Chicken & Gyro",
+        "location": "Ewing Township, NJ",
+        "score": 9.6,
+        "cuisines": [
+          "Halal",
+          "Burgers",
+          "Chicken"
+        ],
+        "price": "$",
+        "note": ""
+      },
+      {
+        "name": "Hamza & Madina Halal Food",
+        "location": "Elizabeth, NJ",
+        "score": 9.5,
+        "cuisines": [
+          "Mediterranean"
+        ],
+        "price": "",
+        "note": ""
+      },
+      {
+        "name": "Soko",
+        "location": "Takoma Park, MD",
+        "score": 9.5,
+        "cuisines": [
+          "Delicatessen"
+        ],
+        "price": "$$",
+        "note": "Supposedly the best cheesesteak in the DMV, and after trying it, I wouldn’t be surprised. Texturally, this was nearly flawless. The bread was pillowy soft yet sturdy enough to hold everything together, with just the right amount of chew and no unnecessary toasting. The ribeye was incredibly tender and juicy, pairing perfectly with the silky caramelized onions and rich, savory cheese. My only critiques would be slightly more seasoning on the steak and the addition of a long hot for some heat and acidity. Otherwise, this was about as close to cheesesteak perfection as it gets."
+      },
+      {
+        "name": "Delhi Garden Indian Restaurant",
+        "location": "Edison, NJ",
+        "score": 9.5,
+        "cuisines": [
+          "Indian"
+        ],
+        "price": "$",
+        "note": ""
+      },
+      {
+        "name": "Del Rossi's Cheesesteak & Pizza CO.",
+        "location": "Philadelphia, PA",
+        "score": 9.4,
+        "cuisines": [
+          "American",
+          "Cheesesteaks",
+          "Pizza"
+        ],
+        "price": "$$",
+        "note": "Flavor was absolutely insane, the only complaint was that the bread was a little tough, but otherwise immaculate"
+      },
+      {
+        "name": "Shahzad’s halal food",
+        "location": "New Brunswick, NJ",
+        "score": 9.4,
+        "cuisines": [
+          "Halal",
+          "Arabic"
+        ],
+        "price": "$$",
+        "note": ""
+      },
+      {
+        "name": "Guac Time Mexican Grill",
+        "location": "New Brunswick, NJ",
+        "score": 9.3,
+        "cuisines": [
+          "New Mexican"
+        ],
+        "price": "$",
+        "note": "Genuinely mogs Chipotle by a country mile. Texturally, it was amazing: chicken was  succulent, rice and vegetables were soft, and crushed tortilla chips on top was the icing on the cake fr. The flavor profile was amazing as well with a great combination of spice and smokey with the habanero and chipotle sauces."
+      },
+      {
+        "name": "Sharif's Famous",
+        "location": "New York, NY",
+        "score": 9.3,
+        "cuisines": [
+          "Halal"
+        ],
+        "price": "$",
+        "note": ""
+      },
+      {
+        "name": "Carbonara",
+        "location": "Arlington, VA",
+        "score": 9.3,
+        "cuisines": [
+          "Italian"
+        ],
+        "price": "$$$",
+        "note": "Been dying to go here since I moved down to the DMV. We all just went straight to their famously known entree. This was definitely the best chicken parm I’ve ever had. The sheer size of the cutlets were insane, and on top of that, they were super crispy and wasn’t even a bit soggy. The vodka sauce was so velvety and smooth, and that complemented the texture of the gnocchi super well. However, I really think the vodka sauce wasn’t as rich in flavor as I would’ve liked. I do think this place is slightly overrated, but definitely a must try if you’re ever down here."
+      },
+      {
+        "name": "Pizza Delizia Restaurant",
+        "location": "South Brunswick Township, NJ",
+        "score": 9.2,
+        "cuisines": [
+          "Delicatessen",
+          "Pizza"
+        ],
+        "price": "$",
+        "note": ""
+      },
+      {
+        "name": "LOS TACOS No.1",
+        "location": "New York, NY",
+        "score": 9.2,
+        "cuisines": [
+          "Mexican",
+          "Tacos",
+          "Taqueria"
+        ],
+        "price": "$$",
+        "note": ""
+      },
+      {
+        "name": "The Pasta Shop",
+        "location": "Denville, NJ",
+        "score": 9.1,
+        "cuisines": [
+          "Italian"
+        ],
+        "price": "$$",
+        "note": "@rd04 and I went on a lunch date!"
+      },
+      {
+        "name": "Victoria's Tratta Italiano",
+        "location": "New Brunswick, NJ",
+        "score": 9.1,
+        "cuisines": [
+          "Italian"
+        ],
+        "price": "$$$",
+        "note": ""
+      },
+      {
+        "name": "Uncle Yu's at the Vineyard",
+        "location": "Livermore, CA",
+        "score": 9.1,
+        "cuisines": [
+          "Chinese"
+        ],
+        "price": "$$",
+        "note": ""
+      },
+      {
+        "name": "Upside Pizza",
+        "location": "New York, NY",
+        "score": 9.0,
+        "cuisines": [
+          "Pizza"
+        ],
+        "price": "$$",
+        "note": "Texturally, these slices were fantastic, and I genuinely don’t think I’ve had many pizzas that executed the balance between crunch and chew this well. The undercarriage was charred to perfection, delivering a beautiful crunch while maintaining a soft and satisfying chew. Flavor-wise, the creamed spinach was rich and deeply savory. The spicy vodka, however, was a bit inconsistent, with uneven flavor distribution across the slice. It had a subtle kick of heat, but I wish the vodka sauce had a more pronounced richness and presence throughout."
+      },
+      {
+        "name": "bb.q Chicken H-mart Edison",
+        "location": "Edison, NJ",
+        "score": 9.0,
+        "cuisines": [
+          "Fried Chicken",
+          "Korean"
+        ],
+        "price": "$",
+        "note": ""
+      },
+      {
+        "name": "Liguria Pizzeria",
+        "location": "Philadelphia, PA",
+        "score": 8.9,
+        "cuisines": [
+          "Pizza"
+        ],
+        "price": "$",
+        "note": "The pizza was incredible from a texture standpoint. The sourdough added a great depth of flavor to the crust, which had an excellent chew and virtually no flop. As for the spicy vodka slice, I found the vodka flavor to be fairly subtle, and it lacked the kick I personally would’ve liked. The funghi, on the other hand, had a really unique, distinct flavor profile, though I wish it had been slightly richer. As for the cheesesteak, the texture was ridiculous. The bread was unbelievably soft, with virtually no toughness or resistance to each bite. Flavor-wise, it delivered exactly what you’d expect from a top tier cheesesteak spot. My only critique, though it could’ve been because I wasn’t particularly hungry, was that the meat could’ve used a bit more seasoning to really elevate the flavor. Overall, an amazing cheesesteak and some seriously high-quality pizza. Both were exceptional texturally, with just a few minor things I would’ve liked to see improved on the flavor side."
+      },
+      {
+        "name": "Parkside Eats",
+        "location": "Metuchen, NJ",
+        "score": 8.9,
+        "cuisines": [
+          "Brunch"
+        ],
+        "price": "$$$",
+        "note": ""
+      },
+      {
+        "name": "El Burro Veloz",
+        "location": "Antioch, CA",
+        "score": 8.8,
+        "cuisines": [
+          "Mexican"
+        ],
+        "price": "$$",
+        "note": ""
+      },
+      {
+        "name": "Ramen Nagomi",
+        "location": "New Brunswick, NJ",
+        "score": 8.8,
+        "cuisines": [
+          "Ramen"
+        ],
+        "price": "$$",
+        "note": ""
+      },
+      {
+        "name": "MADE* Wiches & Wings",
+        "location": "New Brunswick, NJ",
+        "score": 8.8,
+        "cuisines": [
+          "Sandwiches",
+          "Wings"
+        ],
+        "price": "$",
+        "note": ""
+      },
+      {
+        "name": "ANANTARA Restaurant",
+        "location": "Fremont, CA",
+        "score": 8.7,
+        "cuisines": [
+          "South Indian"
+        ],
+        "price": "$$$",
+        "note": ""
+      },
+      {
+        "name": "San Marzano",
+        "location": "New York, NY",
+        "score": 8.7,
+        "cuisines": [
+          "Italian"
+        ],
+        "price": "$$",
+        "note": ""
+      },
+      {
+        "name": "Spice Symphony",
+        "location": "New York, NY",
+        "score": 8.6,
+        "cuisines": [
+          "Indian",
+          "Asian Fusion"
+        ],
+        "price": "$$",
+        "note": ""
+      },
+      {
+        "name": "Gigi's Pasta",
+        "location": "Washington, DC",
+        "score": 8.6,
+        "cuisines": [
+          "Italian"
+        ],
+        "price": "$$",
+        "note": "The pasta itself was cooked perfectly as it wasn’t too chewy or too soft, just the right texture. The pesto was actually really good as it was rich and full of flavor. I also liked the addition of the pine nuts as they added a nice crunch and complemented the pesto really well. My only issue was the chicken as it was a little tough, but other than that, the pasta was great. But like lowkey a hidden gem!"
+      },
+      {
+        "name": "Santa Halal Food",
+        "location": "New York, NY",
+        "score": 8.6,
+        "cuisines": [
+          "Halal",
+          "Middle Eastern",
+          "Food Truck"
+        ],
+        "price": "$",
+        "note": "The chicken and lamb were cooked perfectly, both tender, juicy, and flavorful. The sauces really enhanced the meats, with the red sauce adding great depth, the white sauce being especially comforting, and the cilantro-based green sauce being a welcome change from mint. However, the rice was underseasoned and overly oily, making the platter a bit repetitive after a while. Overall, a solid platter for the price."
+      },
+      {
+        "name": "Flaming Bites Halal Grill",
+        "location": "Edison, NJ",
+        "score": 8.5,
+        "cuisines": [
+          "Halal"
+        ],
+        "price": "$",
+        "note": ""
+      },
+      {
+        "name": "Halal Munchies - Ashburn",
+        "location": "Ashburn, VA",
+        "score": 8.5,
+        "cuisines": [
+          "Middle Eastern",
+          "Halal"
+        ],
+        "price": "$",
+        "note": ""
+      },
+      {
+        "name": "Sweet Maple",
+        "location": "San Francisco, CA",
+        "score": 8.4,
+        "cuisines": [
+          "American",
+          "Californian",
+          "Breakfast"
+        ],
+        "price": "$$",
+        "note": ""
+      },
+      {
+        "name": "Cafe Lift",
+        "location": "Philadelphia, PA",
+        "score": 8.4,
+        "cuisines": [
+          "Cafe",
+          "Brunch",
+          "Breakfast"
+        ],
+        "price": "$$",
+        "note": "The huevos rancheros had a great balance of flavors and textures. The crispy tortilla contrasted nicely with the soft eggs, beans, and melted cheese, while the runny egg yolks brought everything together with an added richness. The potatoes were perfectly tender on the inside with a slightly crispy exterior, and paired incredibly well with the spicy salsa. As for the nutty monkey crespelle, the rich hazelnut spread complemented the sweetness of the bananas and the light, airy whipped cream. The strawberries on the side added a refreshing tartness that balanced the richness of the dish without making it overly sweet. Overall, a great brunch spot."
+      },
+      {
+        "name": "Hattie B's Hot Chicken - Nashville - Midtown",
+        "location": "Nashville, TN",
+        "score": 8.3,
+        "cuisines": [
+          "American",
+          "Southern",
+          "Fried Chicken"
+        ],
+        "price": "$$",
+        "note": ""
+      },
+      {
+        "name": "The Halal Joint",
+        "location": "Lyndhurst, NJ",
+        "score": 8.3,
+        "cuisines": [
+          "Halal"
+        ],
+        "price": "",
+        "note": ""
+      },
+      {
+        "name": "Pete's Hot Chicken",
+        "location": "San Antonio, TX",
+        "score": 8.3,
+        "cuisines": [
+          "Fried Chicken"
+        ],
+        "price": "",
+        "note": ""
+      },
+      {
+        "name": "mezeh",
+        "location": "Arlington, VA",
+        "score": 8.2,
+        "cuisines": [
+          "Mediterranean",
+          "Bowls",
+          "Fast Casual"
+        ],
+        "price": "$",
+        "note": ""
+      },
+      {
+        "name": "CAVA",
+        "location": "North Brunswick Township, NJ",
+        "score": 8.2,
+        "cuisines": [
+          "Mediterranean",
+          "Bowls",
+          "Fast Casual"
+        ],
+        "price": "$",
+        "note": ""
+      },
+      {
+        "name": "Flamin Feathers",
+        "location": "Lawrence Township, NJ",
+        "score": 8.1,
+        "cuisines": [
+          "Fast Food"
+        ],
+        "price": "$$",
+        "note": "From a textural standpoint, the mac and cheese was nice and creamy, while the chicken was juicy and tender, though I wish it had a slightly crispier exterior. The fries were a bit inconsistent, with many becoming soggy while others retained a decent crunch. Flavor-wise, the sauce was delicious and very reminiscent of Chaska’s, but both the chicken and fries could’ve used more seasoning to bring out their flavors. It essentially felt like a Walmart version of Chaska, offering a similar experience but falling slightly short in execution. Regardless, it’s a solid hot chicken spot for sure."
+      },
+      {
+        "name": "DMV Taqueria",
+        "location": "Columbia, MD",
+        "score": 8.1,
+        "cuisines": [
+          "Food Truck",
+          "Mexican",
+          "Tacos"
+        ],
+        "price": "$$",
+        "note": ""
+      },
+      {
+        "name": "Edison TexMex Deli",
+        "location": "Edison, NJ",
+        "score": 8.1,
+        "cuisines": [
+          "Mexican",
+          "Tex-Mex"
+        ],
+        "price": "$",
+        "note": ""
+      },
+      {
+        "name": "Stuff Yer Face",
+        "location": "New Brunswick, NJ",
+        "score": 8.0,
+        "cuisines": [
+          "American",
+          "Fast Food",
+          "Italian"
+        ],
+        "price": "$",
+        "note": ""
+      },
+      {
+        "name": "Roaming Rooster",
+        "location": "Silver Spring, MD",
+        "score": 8.0,
+        "cuisines": [
+          "Fried Chicken"
+        ],
+        "price": "$",
+        "note": "Chicken was nice and crispy, with a good amount of kick too. Quantity wasn’t insane I feel and sauce was good, pretty standard for a hot chicken place. Nothing extraordinary though."
+      },
+      {
+        "name": "Da Nico",
+        "location": "New York, NY",
+        "score": 7.9,
+        "cuisines": [
+          "Italian"
+        ],
+        "price": "$$",
+        "note": "For the carbonara, while the noodles were cooked just right and had a nice texture, I thought the flavor was a bit lackluster, missing that richness I was looking for. As for the cacio e pepe, it wasn’t anything truly extraordinary, but it was decently rich, buttery, and creamy, making it a satisfying eat. While not pictured, I definitely should’ve gotten the vodka pizza, as that was phenomenal. I’ll have to come back just for that. Overall, a pretty solid Italian spot."
+      },
+      {
+        "name": "Hawkers Asian Street Food",
+        "location": "Arlington, VA",
+        "score": 7.9,
+        "cuisines": [
+          "Asian",
+          "Asian Fusion",
+          "Street Food"
+        ],
+        "price": "$$",
+        "note": ""
+      },
+      {
+        "name": "Omar's Pitas & Platters",
+        "location": "Alexandria, VA",
+        "score": 7.9,
+        "cuisines": [
+          "Middle Eastern",
+          "Halal"
+        ],
+        "price": "$",
+        "note": ""
+      },
+      {
+        "name": "Talkin' Tacos Washington DC",
+        "location": "Washington, DC",
+        "score": 7.8,
+        "cuisines": [
+          "Mexican",
+          "Taqueria"
+        ],
+        "price": "$$",
+        "note": ""
+      },
+      {
+        "name": "Kajiken Ramen Fallschurch",
+        "location": "Falls Church, VA",
+        "score": 7.8,
+        "cuisines": [
+          "Japanese",
+          "Ramen"
+        ],
+        "price": "$$",
+        "note": "For the Kaki fry, I think it was genuinely fried to perfection. Upon the first bite, it was insanely juicy and tender. As for the ramen, I thought the broth of the ramen was outstanding, but I do believe the noodles itself didn’t carry the flavor of the broth, so it kinda ruined it for me. Not seen in the picture, but the chicken kaarage was great too as it was super succulent and flavorful with a great texture. Definitely would try other things if I do come again."
+      },
+      {
+        "name": "Manzil Cafe",
+        "location": "South Brunswick Township, NJ",
+        "score": 7.7,
+        "cuisines": [
+          "Coffee Shop"
+        ],
+        "price": "$",
+        "note": ""
+      },
+      {
+        "name": "Destination Dogs",
+        "location": "New Brunswick, NJ",
+        "score": 7.7,
+        "cuisines": [
+          "American",
+          "Fast Food",
+          "Hot Dogs"
+        ],
+        "price": "$$",
+        "note": ""
+      },
+      {
+        "name": "Dipped N' Smashed",
+        "location": "Hoboken, NJ",
+        "score": 7.6,
+        "cuisines": [
+          "Burgers",
+          "Fast Food"
+        ],
+        "price": "$",
+        "note": ""
+      },
+      {
+        "name": "Andy's Pizza NOMA",
+        "location": "Washington, DC",
+        "score": 7.6,
+        "cuisines": [
+          "Pizza"
+        ],
+        "price": "$",
+        "note": "Flavors are pretty standard. it is good pizza but nothing crazy. There was a lack of integrity so the slices were flimsy."
+      },
+      {
+        "name": "SMASHVILLE Hot Chicken & Burgers",
+        "location": "New Brunswick, NJ",
+        "score": 7.6,
+        "cuisines": [
+          "Burgers"
+        ],
+        "price": "$",
+        "note": "I’ve been here before and had a great experience, but unfortunately, this most recent visit was a serious drop-off. The portion sizes were underwhelming, especially the amount of chicken. The sauce was tasty, but there was noticeably less of it compared to my last visit, which left the fries tasting pretty dry. The pickle added a nice touch of acidity, and the chicken itself was good quality, but it definitely could’ve used more seasoning. Overall, pretty disappointing considering how much I enjoyed this place the first time around."
+      },
+      {
+        "name": "Taqueria Azteca",
+        "location": "Dublin, CA",
+        "score": 7.5,
+        "cuisines": [
+          "Taqueria"
+        ],
+        "price": "$",
+        "note": ""
+      },
+      {
+        "name": "Ted's Bulletin",
+        "location": "Washington, DC",
+        "score": 7.5,
+        "cuisines": [
+          "American",
+          "Breakfast",
+          "Diner"
+        ],
+        "price": "$$",
+        "note": "Mac & cheese bites were amazing! The Pancakes as a whole were good, but by themselves lacked flavor. Pop Tarts had a nice texture, and nice flavor profile, but was lacking just slightly."
+      },
+      {
+        "name": "Belga Cafe",
+        "location": "Washington, DC",
+        "score": 7.4,
+        "cuisines": [
+          "Belgian"
+        ],
+        "price": "$$",
+        "note": ""
+      },
+      {
+        "name": "Namkeen",
+        "location": "North Brunswick Township, NJ",
+        "score": 7.4,
+        "cuisines": [
+          "Pakistani",
+          "Fried Chicken"
+        ],
+        "price": "$$",
+        "note": "The flavor profile was pretty solid, not as spicy as I would’ve liked tho tbh. The quantity was a little disappointing, and there wasn’t enough sauce or meat for the amount of fries that were there, so it was a little dry.  Apparently, I could’ve asked for more, but I guess for next time."
+      },
+      {
+        "name": "Tommy's Tavern + Tap",
+        "location": "Edison, NJ",
+        "score": 7.4,
+        "cuisines": [
+          "Bar",
+          "Sports Bar"
+        ],
+        "price": "$$",
+        "note": ""
+      },
+      {
+        "name": "Busn' Halal From The Streets of NYC",
+        "location": "Annandale, VA",
+        "score": 7.3,
+        "cuisines": [
+          "Halal",
+          "Chicken"
+        ],
+        "price": "$",
+        "note": "The combination of sauces I got didn’t work together as well as I would’ve liked. The bus’n sauce was a little too tangy, which would’ve been fine, but the house spicy sauce wasn’t as strong to balance it out. I thought the jerk chicken was pretty solid, but the lamb, tbh, was pretty mid. The spicy basmati rice itself was decently seasoned, but it wasn’t really that spicy, or at least to the extent that it was advertised. I thought it was a refreshing platter, but it really wasn’t anything crazy. Overrated on social media fs."
+      },
+      {
+        "name": "Jonny's Pizza",
+        "location": "New York, NY",
+        "score": 7.3,
+        "cuisines": [
+          "Italian",
+          "Pizza"
+        ],
+        "price": "$$",
+        "note": "The vodka sauce wasn’t quite as rich as I would’ve liked, and the undercarriage was just okay. Good pizza overall, but nothing insane."
+      },
+      {
+        "name": "LittleOaxaca",
+        "location": "Jersey City, NJ",
+        "score": 7.2,
+        "cuisines": [
+          "Mexican"
+        ],
+        "price": "",
+        "note": ""
+      },
+      {
+        "name": "Little Sicily Pizza 2",
+        "location": "Philadelphia, PA",
+        "score": 7.2,
+        "cuisines": [
+          "Pizza",
+          "Indian",
+          "Cheesesteaks"
+        ],
+        "price": "$",
+        "note": "The bread roll was definitely a highlight. It was lightly toasted on the outside, incredibly soft on the inside, and had great structural integrity without feeling too dense or chewy. The chicken itself was well-seasoned and had a nice kick of heat that complemented the overall flavor. However, I wasn’t a huge fan of the ground chicken texture and would have much preferred shredded or grilled chicken for a more satisfying bite. The portion of chicken was also noticeably lacking, throwing off the bread-to-filling ratio. On top of that, there wasn’t nearly enough cheese to bring everything together, leaving the sandwich feeling somewhat dry. Overall, it was a great concept with a lot of potential, but I wish the execution had been better."
+      },
+      {
+        "name": "Legends Halal Grill",
+        "location": "College Park, MD",
+        "score": 7.2,
+        "cuisines": [
+          "Halal"
+        ],
+        "price": "$",
+        "note": ""
+      },
+      {
+        "name": "Osteria Ama Philly",
+        "location": "Philadelphia, PA",
+        "score": 7.1,
+        "cuisines": [
+          "Italian"
+        ],
+        "price": "$$$",
+        "note": ""
+      },
+      {
+        "name": "Red Lobster",
+        "location": "South Plainfield, NJ",
+        "score": 7.1,
+        "cuisines": [
+          "American",
+          "Seafood"
+        ],
+        "price": "$$",
+        "note": ""
+      },
+      {
+        "name": "Fluffies Hot Chicken - Bayonne",
+        "location": "Bayonne, NJ",
+        "score": 7.0,
+        "cuisines": [
+          "American",
+          "Fried Chicken",
+          "Indian"
+        ],
+        "price": "$$",
+        "note": ""
+      },
+      {
+        "name": "Asad's Hot Chicken",
+        "location": "North Brunswick Township, NJ",
+        "score": 7.0,
+        "cuisines": [
+          "Fried Chicken",
+          "Chicken",
+          "Halal"
+        ],
+        "price": "$$",
+        "note": ""
+      },
+      {
+        "name": "Nando's PERi-PERi",
+        "location": "Ashburn, VA",
+        "score": 6.9,
+        "cuisines": [
+          "Portuguese",
+          "South African"
+        ],
+        "price": "$$",
+        "note": "Quality of chicken was solid, wasn’t insanely flavorful though. Perinaise was pretty much just regular mayonaise, the mac and cheese was below average, and the fries were standard."
+      },
+      {
+        "name": "Cravinghourhalal",
+        "location": "College Park, MD",
+        "score": 6.9,
+        "cuisines": [
+          "Halal"
+        ],
+        "price": "$",
+        "note": "The portion size of this platter was insane! Unfortunately, the flavor profile just didn’t quite hit the mark. While the meat was tender, it lacked the succulence and seasoning I was hoping for. The sauces weren’t as rich or flavorful as I would’ve liked, and the overall combination leaned more tangy than anything else. The rice was also pretty bland and didn’t add much to the dish. Overall, it was a decent platter, especially considering the generous portions, but nothing particularly memorable."
+      },
+      {
+        "name": "Taco Mahal",
+        "location": "New York, NY",
+        "score": 6.9,
+        "cuisines": [
+          "Indian"
+        ],
+        "price": "$$",
+        "note": ""
+      },
+      {
+        "name": "Cello's Pizzeria",
+        "location": "New York, NY",
+        "score": 6.8,
+        "cuisines": [
+          "Pizza",
+          "Italian"
+        ],
+        "price": "$$",
+        "note": ""
+      },
+      {
+        "name": "Tommys Tavern + Tap",
+        "location": "Princeton, NJ",
+        "score": 6.8,
+        "cuisines": [
+          "American",
+          "Pub",
+          "Bar Food"
+        ],
+        "price": "$$",
+        "note": ""
+      },
+      {
+        "name": "El Jefe's Taqueria - New Brunswick",
+        "location": "New Brunswick, NJ",
+        "score": 6.7,
+        "cuisines": [
+          "Mexican",
+          "Taqueria",
+          "Tacos"
+        ],
+        "price": "$",
+        "note": ""
+      },
+      {
+        "name": "Torchy's Tacos",
+        "location": "Allen, TX",
+        "score": 6.7,
+        "cuisines": [
+          "New Mexican",
+          "Tacos"
+        ],
+        "price": "$",
+        "note": ""
+      },
+      {
+        "name": "Tropical Smoothie Cafe",
+        "location": "New Brunswick, NJ",
+        "score": 6.5,
+        "cuisines": [
+          "Açaí Bowls",
+          "Cafe"
+        ],
+        "price": "$",
+        "note": "It’s good for what it is. There wasn’t that much chicken, but the flavor profile was good. Nothing crazy though at all."
+      },
+      {
+        "name": "Richie's Hot Chicken",
+        "location": "San Antonio, TX",
+        "score": 6.3,
+        "cuisines": [
+          "Fried Chicken"
+        ],
+        "price": "$",
+        "note": ""
+      },
+      {
+        "name": "Velvet Taco",
+        "location": "San Antonio, TX",
+        "score": 6.0,
+        "cuisines": [
+          "Tacos"
+        ],
+        "price": "$$",
+        "note": ""
+      },
+      {
+        "name": "30 Burgers & Brews",
+        "location": "New Brunswick, NJ",
+        "score": 5.8,
+        "cuisines": [
+          "Burgers",
+          "Beer",
+          "American"
+        ],
+        "price": "$",
+        "note": ""
+      },
+      {
+        "name": "NY Gyro King",
+        "location": "San Antonio, TX",
+        "score": 5.6,
+        "cuisines": [
+          "Mediterranean",
+          "Bagels",
+          "Greek"
+        ],
+        "price": "",
+        "note": ""
+      },
+      {
+        "name": "Lupo Marino",
+        "location": "Washington, DC",
+        "score": 5.4,
+        "cuisines": [
+          "Italian",
+          "Pizza"
+        ],
+        "price": "$$$",
+        "note": ""
+      },
+      {
+        "name": "Lil' Frankie's",
+        "location": "New York, NY",
+        "score": 5.2,
+        "cuisines": [
+          "Italian",
+          "Pizza"
+        ],
+        "price": "$$$",
+        "note": ""
+      },
+      {
+        "name": "Kao Thai",
+        "location": "Silver Spring, MD",
+        "score": 4.9,
+        "cuisines": [
+          "Thai"
+        ],
+        "price": "$$",
+        "note": ""
+      },
+      {
+        "name": "Wild Tacoz",
+        "location": "Falls Church, VA",
+        "score": 4.7,
+        "cuisines": [
+          "Greek",
+          "Mexican"
+        ],
+        "price": "$",
+        "note": "Texturally, I wasn’t a fan. The quesadilla was very flimsy, and I would’ve preferred the tortilla to be fried a little longer for a crispier finish. As for the chicken, I would’ve preferred grilled over shredded, as the filling felt like straight cheese. The salsa had a little kick but was lackluster flavor-wise, and overall, the dish lacked depth of flavor."
+      },
+      {
+        "name": "The Champs Kitchen",
+        "location": "Silver Spring, MD",
+        "score": 4.5,
+        "cuisines": [
+          "Jamaican",
+          "Fusion"
+        ],
+        "price": "",
+        "note": ""
+      },
+      {
+        "name": "Raising Cane's Chicken Fingers",
+        "location": "Katy, TX",
+        "score": 4.3,
+        "cuisines": [
+          "Fast Food",
+          "Fried Chicken",
+          "American"
+        ],
+        "price": "$",
+        "note": ""
+      },
+      {
+        "name": "Halal Cart SF",
+        "location": "San Francisco, CA",
+        "score": 4.1,
+        "cuisines": [
+          "Halal"
+        ],
+        "price": "$",
+        "note": ""
+      },
+      {
+        "name": "SIGRI INDIAN BBQ (North Brunswick)",
+        "location": "North Brunswick Township, NJ",
+        "score": 3.8,
+        "cuisines": [
+          "Indian"
+        ],
+        "price": "$",
+        "note": ""
+      },
+      {
+        "name": "Panda Express",
+        "location": "Brentwood, CA",
+        "score": 3.6,
+        "cuisines": [
+          "Chinese"
+        ],
+        "price": "$",
+        "note": ""
+      },
+      {
+        "name": "Eastern Gourmet 海纳百川",
+        "location": "College Park, MD",
+        "score": 3.4,
+        "cuisines": [
+          "Chinese",
+          "Asian",
+          "Szechuan"
+        ],
+        "price": "$$",
+        "note": ""
+      }
+    ],
+    "Coffee & Tea": [
+      {
+        "name": "Akihi Bubble Tea",
+        "location": "New Brunswick, NJ",
+        "score": 10.0,
+        "cuisines": [
+          "Bubble Tea"
+        ],
+        "price": "$$",
+        "note": ""
+      }
+    ]
+  }
+}
